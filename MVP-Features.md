@@ -6,19 +6,19 @@
 * Product can include name, description, options, image, price, and availability.
 * Logged in users can purchase directly from the listing page.
 
-## Shopping Cart  
+### Shopping Cart  
 * Logged in users can add, delete, or update the quantity of an item on their cart. 
 * Logged in users can purchase from the shopping cart.
 
-## Comments / Reviews
+### Comments / Reviews
 * Logged in users that have previously purchased the listed item can leave a review/comment on the listing.
 
-## Search 
+### Search 
 * All users logged in or not can search for the item they are looking for, from the search bar at the top of the page.
 
 # Bonus
-## Categories 
+### Categories 
 
  
-## Favorites
+### Favorites
 
