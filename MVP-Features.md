@@ -1,6 +1,6 @@
 
 # MVP Features
-## Product Listings 
+### Product Listings 
 * Users can upload, update, and delete listings. 
 * All users and non-users can browse the website.
 * Product can include name, description, options, image, price, and availability.
