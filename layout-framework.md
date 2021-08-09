@@ -1,8 +1,7 @@
 # User-facing routes
 
-## `/login`
 
-### Log in page
+## `/login`
 
 This page displays a login form
 
@@ -15,8 +14,6 @@ This page displays a login form
 
 This page displays a signup form.
 
-### Sign up page
-
 * `GET /users/signup`
 * `POST /users/signup`
 * `GET /users/login`         Reroutes to log in form 
@@ -24,7 +21,7 @@ This page displays a signup form.
                          
 ## `/` 
 
-This page displays the five most recent stories and their claps, as well as a navigation bar with login/signup or logout buttons.  Each story can be clicked on to view its specified page.
+This page displays..
 
 * `GET /`
 * `GET /stories/new`       (logged in)
