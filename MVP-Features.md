@@ -1,11 +1,24 @@
 
 # MVP Features
 ## Product Listings 
-* Users can upload, update, and delete listings. All users and non-users can browse the website
-* Shopping Cart - Users 
-* Comments / Reviews - 
-* Search - 
+* Users can upload, update, and delete listings. 
+* All users and non-users can browse the website.
+* Product can include name, description, options, image, price, and availability.
+* Logged in users can purchase directly from the listing page.
 
-## Bonus
-* Categories -
-* Favorites -
+## Shopping Cart  
+* Logged in users can add, delete, or update the quantity of an item on their cart. 
+* Logged in users can purchase from the shopping cart.
+
+## Comments / Reviews
+* Logged in users that have previously purchased the listed item can leave a review/comment on the listing.
+
+## Search 
+* All users logged in or not can search for the item they are looking for, from the search bar at the top of the page.
+
+# Bonus
+## Categories 
+
+ 
+## Favorites
+
