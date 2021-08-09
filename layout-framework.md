@@ -24,9 +24,4 @@ This page displays a signup form.
 This page displays..
 
 * `GET /`
-* `GET /stories/new`       (logged in)
-* `GET /stories/:id`        view that exact story
-* `GET /users/login`         log in
-* `GET /users/signup`        sign up
-* `POST /users/logout`       log out referesh 
-* `GET /users/:id`
+
