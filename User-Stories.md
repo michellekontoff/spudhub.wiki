@@ -74,14 +74,25 @@
 
 ### Updating
 
-
+* When I'm on the `/shopping-cart` page:
   * As a LI user I want to be able to update the quantity of each item in my cart.  
 * As a LI user I want to be able to add items to my cart from the product page.
 
 ### Deleting
 
 * When I'm on the `/shopping-cart` page:
-* 
+ * As a LI user I want to be able to delete items from my cart.
 
-### Reviews
+## Reviews
+
+### Creating 
+
 * As a LI user I want to be able to leave a review if I have purchase a product.
+
+### Viewing
+
+### Updating
+
+### Deleting
+
+## Search 
