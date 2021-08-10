@@ -30,7 +30,7 @@
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in(LI) user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent product listings.
       * So that I can easily log out to keep my information secure.
@@ -39,14 +39,14 @@
 
 ### Create product 
 
-* As a logged-in user I want to be able to create a new product listing. 
+* As a LI user I want to be able to create a new product listing. 
   * When I'm on the `/products/new` page:
     * I can create and submit a new product.
     * So that I can make lots of money.
 
 ### Viewing
 
-* As a logged-out(LO) _or_ logged-in(LI) user I want to be able to view the most recent posted products on the landing page.
+* As a logged-out(LO) _or_ LI user I want to be able to view the most recent posted products on the landing page.
 * If you are LI or LO users I want to be able to go to a specific product page where I can also view the reviews and product descriptions.
 * If I am a LI user I want to be able to see a purchasing button on the product page.
 
@@ -85,12 +85,27 @@
 
 ### Creating 
 
-* As a LI user I want to be able to leave a review if I have purchase a product.
+* When I'm on the `/products/:id` page:
+  * As a LI user I want to be able to leave a review on the product page of products I've purchased.
 
 ### Viewing
 
+* When I'm on the `/products/:id` page:
+  * As a LI _or_ LO user I want to be able to view the reviews on a product page.
+
 ### Updating
+
+* When I'm on the `/product/:id` page:
+  * As a LI user I want to be able to edit my review.
+    * I can click the "Edit" button next to my review and edit it.
 
 ### Deleting
 
+* When I'm on the `/product/:id` page:
+  * As a LI user I want to be able to delete my review.
+    * By clicking the "Delete" button next to my review I can delete the review.
+
 # Search 
+
+* As a LO _or_ LI user I can use the search bar to find products by name.
+  * I want to be able to search a product by name and have the search return any products that match my input.
