@@ -27,6 +27,7 @@
   * When I'm on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As a Demo user I have all the functionality that a logged-in user has.
 
 ### Log Out
 
