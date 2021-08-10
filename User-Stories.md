@@ -81,7 +81,7 @@
 * When I'm on the `/shopping-cart` page:
  * As a LI user I want to be able to delete items from my cart.
 
-# Reviews/Comments
+# Reviews
 
 ### Creating 
 
