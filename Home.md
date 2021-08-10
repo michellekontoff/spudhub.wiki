@@ -11,3 +11,7 @@ List of user stories for each feature
 ## [Layout Framework](https://github.com/michellekontoff/spudhub/wiki/layout-framework)
 
 List and layout of our framework routes
+
+## [Database Schema](https://github.com/michellekontoff/spudhub/wiki/Database-Schema)
+
+List of tables and relationships in our database
