@@ -16,6 +16,9 @@
 ### Search 
 * All users logged in or not can search for the item they are looking for, from the search bar at the top of the page.
 
+### Demo User
+* A user can login in as a demo user and has all the functionality a logged-in user has.
+
 # Bonus
 ### Categories 
 
