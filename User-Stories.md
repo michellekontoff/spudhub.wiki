@@ -42,9 +42,9 @@
 ### Create product 
 
 * As a logged-in user I want to be able to create a new product listing. 
- * When I'm on the `/products/new` page:
-  * I can create and submit a new product.
-   * So that I can make lots of money.
+  * When I'm on the `/products/new` page:
+    * I can create and submit a new product.
+    * So that I can make lots of money.
 
 ### Viewing
 
@@ -55,16 +55,33 @@
 ### Updating 
 
 * As a LI user I want to be able to edit and update my created product listing when I click the edit button on the product page.
- * When I am on the `/products/:id` page:
-  * I can click "Edit" to make permanent changes to the product listed.
+  * When I am on the `/products/:id` page:
+    * I can click "Edit" to make permanent changes to the product listed.
 
 ### Deleting 
 
 * As a LI user I want to be able to delete my product that I've listed by clicking the Delete button associated with the product.
- * When I'm on the `/products/:id` page:
-  * I can click on "Delete" to permanently delete a product
+  * When I'm on the `/products/:id` page:
+    * I can click on "Delete" to permanently delete a product.
 
 ## Shopping Cart
+
+### Viewing
+* When I'm on the `/shopping-cart` page:
+  * As a LI user I want to be able to see all my items with their quantities and their prices.
+  * As a LI user I want to be able to see the subtotal and purchase button at the bottom of the page.
+  * I can get to my shopping cart page from the nav bar
+
+### Updating
+
+
+  * As a LI user I want to be able to update the quantity of each item in my cart.  
+* As a LI user I want to be able to add items to my cart from the product page.
+
+### Deleting
+
+* When I'm on the `/shopping-cart` page:
+* 
 
 ### Reviews
 * As a LI user I want to be able to leave a review if I have purchase a product.
