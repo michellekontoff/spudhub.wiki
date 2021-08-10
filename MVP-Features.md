@@ -10,8 +10,8 @@
 * Logged in users can add, delete, or update the quantity of an item on their cart. 
 * Logged in users can purchase from the shopping cart.
 
-### Comments / Reviews
-* Logged in users that have previously purchased the listed item can leave a review/comment on the listing.
+### Reviews
+* Logged in users that have previously purchased the listed item can leave a review on the listing.
 
 ### Search 
 * All users logged in or not can search for the item they are looking for, from the search bar at the top of the page.
