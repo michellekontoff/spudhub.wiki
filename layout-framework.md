@@ -17,7 +17,8 @@ This page displays a signup form.
 * `GET /users/signup`
 * `POST /users/signup`
 * `GET /users/login`         Reroutes to log in form 
-                         
+                       
+
 ## `/` 
 
 This page displays..
