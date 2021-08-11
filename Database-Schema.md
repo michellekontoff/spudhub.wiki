@@ -38,7 +38,14 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-
+# Orders 
+| column name  | datatype |       details       |   
+|:------------:|:--------:|:-------------------:|
+| id      |  integer |     not null, PK    |   
+| user_id   |  integer | not null, FK(Users) |   
+| total_price |  decimal |       not null      |   
+| created_at  |   date   |       not null      |   
+| updated_at  |   date   |       not null      |   
 
 # Reviews
 | column name | datatype | details |
@@ -50,4 +57,6 @@
 | rating | integer | not null default:0 |
 | created_at | date | not null |
 | updated_at | date | not null |
+
+
 
