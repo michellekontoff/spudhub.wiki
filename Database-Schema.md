@@ -14,8 +14,9 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | not null |
 | userId | integer | not null, FK(Users) |
+| quantity | integer | not null, default:1 |
+| productId | integer | not null , FK(Products) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
@@ -28,19 +29,8 @@
 | name | string(50) | unique |
 | userId | integer | not null, FK(Users) |
 | description | string(255) | not null |
-| price | integer | not null |
+| price | decimal | not null |
 | quantity | integer | not null |
-| createdAt | date | not null |
-| updatedAt | date | not null |
-
-
-
-# Shopping List (joins table)
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| productId | integer| not null, FK(Products)|
-| shoppingCartId | integer | not null, FK(Shopping Cart) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
@@ -53,7 +43,7 @@
 | userId | integer| not null, FK(Users)|
 | productId | integer | not null, FK(Products)|
 | review | text | not null |
-| rating | integer | not null |
+| rating | integer | not null default:0 |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
