@@ -19,15 +19,20 @@ This page displays a signup form.
 * `GET /users/login`         Reroutes to log in form 
                        
 
-## `/listings` 
+## `/` 
 
-This page displays..
+This page displays the users and their items available for purchase 
 
-* `GET /`
 * `GET /listings/id`
 * `GET /users/id`
-* `GET /cart`
+* `GET /cart/id`           *confirm this*
 
-## `/listings/id`
+## `/users/id`
+
+this page displays a user information and produces, if the user logged in is the same as the page. CRUD options also appear.
+
+* `GET /listings/id`        takes you directly to the product page
+* `GET /users/id`           recent reviews are displayed here. takes you to the page of another user if clicked on
+* `GET /`                   go to the home page
 
 
