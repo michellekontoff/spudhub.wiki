@@ -40,7 +40,7 @@
 
 # Orders 
 | column name  | datatype |       details       |   
-|:------------:|:--------:|:-------------------:|
+|------------|--------|-------------------|
 | id      |  integer |     not null, PK    |   
 | user_id   |  integer | not null, FK(Users) |   
 | total_price |  decimal |       not null      |   
