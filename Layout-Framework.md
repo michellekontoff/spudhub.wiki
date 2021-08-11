@@ -19,9 +19,15 @@ This page displays a signup form.
 * `GET /users/login`         Reroutes to log in form 
                        
 
-## `/` 
+## `/listings` 
 
 This page displays..
 
 * `GET /`
+* `GET /listings/id`
+* `GET /users/id`
+* `GET /cart`
+
+## `/listings/id`
+
 
