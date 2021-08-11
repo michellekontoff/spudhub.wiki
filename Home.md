@@ -15,3 +15,7 @@ List and layout of our framework routes
 ## [Database Schema](https://github.com/michellekontoff/spudhub/wiki/Database-Schema)
 
 List of tables and relationships in our database
+
+## [API Routes](https://github.com/michellekontoff/spudhub/wiki/API-Routes)
+
+List of API routes that will be used in our application
