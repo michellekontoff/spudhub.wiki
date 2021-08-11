@@ -59,4 +59,4 @@
 | updated_at | date | not null |
 
 
-
+![Database Schema](https://imgur.com/a/riqfpnZ)
