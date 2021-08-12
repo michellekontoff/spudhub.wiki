@@ -2,9 +2,17 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## User
+
+  * `GET /api/users/:id`
+
+  * `POST /api/users/:id`
+
+  * `DELETE /api/users/:id`
+
 ## Products
 
-* A logged in and logged out get list of visible products without causing a refresh/redirect.
+* A logged in and logged out user can get list of visible products without causing a refresh/redirect.
 
   * `GET /api/products/`
 
@@ -16,10 +24,18 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `DELETE /api/products/:id`
 
-## User
+## Orders
 
-  * `GET /api/users/:id`
+* A logged in and logged out user can get list of products in their shopping cart without causing a refresh/redirect.
 
-  * `POST /api/users/:id`
+  * `GET /api/orders/`
 
-  * `DELETE /api/users/:id`
+* A logged in user may update their shopping cart without causing a refresh/redirect.
+
+  * `POST /api/orders/:id/products/:id`
+
+* A logged in user may delete an item from their shopping cart without causing a refresh/redirect.
+
+  * `DELETE /api/orders/:id/products/:id`
+
+
