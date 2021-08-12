@@ -59,4 +59,4 @@
 | updated_at | date | not null |
 ### One to Many (User < Reviews, Product < Reviews)   
 
-![Database Schema](https://i.imgur.com/R17PzpD.png)
+![Database Schema](https://i.imgur.com/fHD0W8G.png)
