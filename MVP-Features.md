@@ -20,8 +20,9 @@
 * A user can login in as a demo user and has all the functionality a logged-in user has.
 
 # Bonus
+
 ### Categories 
+* Products can be split into categories and tagged
 
- 
 ### Favorites
-
+* Users can favorites items and later pull up a list of favorite items
