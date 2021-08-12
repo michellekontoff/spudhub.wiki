@@ -14,7 +14,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| user_id | integer | not null, FK(Users) |
+| order_id | integer | not null, FK(Users) |
 | quantity | integer | not null, default:1 |
 | product_id | integer | not null , FK(Products) |
 | created_at | date | not null |
