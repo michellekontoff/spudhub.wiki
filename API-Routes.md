@@ -27,3 +27,9 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may delete one of their own products, removing it from the list of visible products without causing a refresh/redirect.
 
   * `DELETE /api/products/:id`
+
+## Shopping Cart
+
+* Uses a combination of cookies and the store. Doesn't access the database.
+
+* Logged in users can edit their shopping cart without causing a refresh.
