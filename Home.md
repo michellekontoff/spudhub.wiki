@@ -19,3 +19,7 @@ List of tables and relationships in our database
 ## [API Routes](https://github.com/michellekontoff/spudhub/wiki/API-Routes)
 
 List of API routes that will be used in our application
+
+## [Wireframes](https://github.com/michellekontoff/spudhub/wiki/Wireframes)
+
+List of wireframe designs for each page
