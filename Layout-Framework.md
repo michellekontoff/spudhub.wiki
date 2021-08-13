@@ -25,7 +25,7 @@ This page displays the users and their products available for purchase
 
 * `GET /listings/id`
 * `GET /users/id`
-* `GET /cart/id`           *confirm this*
+* `GET /cart`           *confirm this*
 
 ## `/users/id`
 
