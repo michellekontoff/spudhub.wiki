@@ -20,22 +20,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/products/:id`
 
+* A logged in user may update the details of products they listed without refreshing the page.
+
+  * `UPDATE /api/products/:id`
+
 * A logged in user may delete one of their own products, removing it from the list of visible products without causing a refresh/redirect.
 
   * `DELETE /api/products/:id`
-
-## Orders
-
-* A logged in and logged out user can get list of products in their shopping cart without causing a refresh/redirect.
-
-  * `GET /api/orders/`
-
-* A logged in user may update their shopping cart without causing a refresh/redirect.
-
-  * `POST /api/orders/:id/products/:id`
-
-* A logged in user may delete an item from their shopping cart without causing a refresh/redirect.
-
-  * `DELETE /api/orders/:id/products/:id`
-
-
