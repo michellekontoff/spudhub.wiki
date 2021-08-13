@@ -29,7 +29,7 @@ This page displays the users and their products available for purchase
 
 ## `/users/id`
 
-this page displays a user information and their produces, if the user logged in is the same as the page. CRUD options also appear.
+this page displays a user information and their products, if the user logged in is the same as the page. CRUD options also appear.
 
 * `GET /listings/id`        takes you directly to the product page
 * `GET /users/id`           recent reviews are displayed here. takes you to the page of another user if clicked on
@@ -37,7 +37,7 @@ this page displays a user information and their produces, if the user logged in 
 
 ## `/listings/id`
 
-this page displays a produce. if the produce belongs to the user logged in, CRUD options appear. Other users and not-logged in users can view the produce but only a logged in user can purchase
+this page displays a product. if the product belongs to the user logged in, CRUD options appear. Other users and not-logged in users can view the produce but only a logged in user can purchase
 
 * `GET /users/id`          can go to another user page from the reviews section, or from the seller of the produce
 * `GET /listings`          go to the home page
