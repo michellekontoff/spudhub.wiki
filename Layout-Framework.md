@@ -21,7 +21,7 @@ This page displays a signup form.
 
 ## `/listings` 
 
-This page displays the users and their produces available for purchase 
+This page displays the users and their products available for purchase 
 
 * `GET /listings/id`
 * `GET /users/id`
