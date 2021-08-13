@@ -19,11 +19,12 @@ This page displays a signup form.
 * `GET /users/login`         Reroutes to log in form 
                        
 
-## `/listings` 
+## `/products` 
 
 This page displays the users and their products available for purchase 
 
-* `GET /listings/id`
+* `GET /`
+* `GET /products/id`
 * `GET /users/id`
 * `GET /cart`           *confirm this*
 
