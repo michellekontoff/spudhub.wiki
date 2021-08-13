@@ -11,7 +11,7 @@
 
 
 
-# Order Details
+# Order Details (Joins Table)
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
