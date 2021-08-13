@@ -1,4 +1,4 @@
-## Home Page
+## Landing Page
 ![](https://raw.githubusercontent.com/michellekontoff/spudhub/main/documentation/wireframes/home.png)
 
 ## Product Details Modal
