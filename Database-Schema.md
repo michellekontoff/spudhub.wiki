@@ -32,6 +32,7 @@
 | user_id | integer | not null, FK(Users) |
 | description | string(255) | not null |
 | price | decimal | not null |
+| image | TEXT |  |
 | quantity | integer | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
